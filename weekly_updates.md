@@ -17,9 +17,43 @@
 **Status**:
 
 ### 2026-11-14
+1. Expanded on current rules:
+>
+      # Vowel / Nasal Adjacency Voicing k > g
+      s= re.sub(r'(k+(?=[aeioua̱ü$])|k+(?=[nm$]))', r'g',s)
+      # Vowel / Nasal Adjacency Voicing p > b
+      s= re.sub(r'(p+(?=[aeioua̱ü$])|p+(?=[nm$]))', r'b',s)
+      # Vowel / Nasal Adjacency Voicing t > d
+      s= re.sub(r'(t+(?=[aeioua̱ü$])|t+(?=[nm$]))', r'd',s)
+      # Vowel / Nasal Adjacency Voicing ky > gy
+      s= re.sub(r'(ky+(?=[aeioua̱ü$])|ky+(?=[nm$]))', r'gy',s)
+      # Vowel / Nasal Adjacency Voicing x_ > g_
+      s= re.sub(r'(x̱+(?=[aeioua̱ü$])|x̱+(?=[nm$]))', r'g̱',s)
+      # Vowel Adjacency Voicing k_ > g_
+      s= re.sub(r'ḵ+(?=[aeioua̱ü$])', r'g̱',s)
+      # Vowel Adjacency Voicing kw > gw
+      s= re.sub(r'kw+(?=[aeioua̱ü$])', r'gw',s)
+      # Epenthesis, Unvoiced Uvular Trigger
+      s = re.sub(r'((?<=[x̱])(?=i$))', r'\1a',s)
+      # Epenthesis, Voiced Uvular Trigger Diphthongization
+      s = re.sub(r'((?<=[g̱x̱])(?=i$)|(?=it$))', r'\1a',s)
+      # Double Fricative Deletion
+      s= re.sub(r'([ss])\1', r'\1', s)
+      s= re.sub(r"(?:(?<=ch|ts)|(?<=ts'))sm\b", r"m", s)
+2. Need to be careful for whether ...$ (sensitive at right edge/end of string) or ... \b word boundary. Will discuss with SNg about which is better: being consistent with \b in general or rule-based.
+3. Figured out **(?:(?<=ch|ts)|(?<=ts')** allows for multiple environments, conceivably (..., **r"..."**, s) would allow for multiple exponents? variation? like (?:(?=[i'i|ii']|(?=[i']) ... maybe?
+   - Will see if it works for root-rewrite rules.
+4. Next steps --> Low-hanging rule conversion. Will do next week.
+5. Good pace for demo in December!
+6. Will discuss report writing with SNg, next meeting (2026-11-25).
+
 ### 2026-11-13
-### 2026-11-12
-### 2026-11-11
+1. Meeting with SNg:
+   - Steps forward for phonology section. Edits must be done in phonology.py/ import re is inserted after annotations.
+   - General rewrite rules in progress:
+     - Worked on Glide Insert (Epenthesis); Double Dental Stop Deletion (Deletion); Began Vowel Adjacency Voicing.
+2. Relative rule order is defined in fst already (hehehe!). However, rule rewrites mean refresher on regular expressions.
+3. Note: some rules have sensitivity to \b or $ for end of word at right-edge. Will need to consider stress assignment too ... since in original fst, $ is used for stress.
 ### 2026-11-10
 1. Word from community partners!
    - Phrase Builder: New look is exciting. AEdgar's priority is to show/when to use the words that appear. How to frame word-building is pedagogical pivot?
