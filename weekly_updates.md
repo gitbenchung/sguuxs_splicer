@@ -1,3 +1,52 @@
+# Week 11
+## 2026-11-15 - 2026-11-21
+## Work Streams Schedule Week 11
+> [!NOTE]
+> *See course outline for stream completion rubric* (i.e., completion of green cells 🟩 vs others & how they accrue).
+
+- [] Administration: Negotiate feedback from community on TouchCounts
+
+**Status**:
+
+- [] Testing: Get all tests to pass!
+
+**Status**:
+
+- [] Rewrites: Final fixes
+
+**Status**: Ongoing!
+
+### 2026-11-21
+### 2026-11-20
+### 2026-11-19
+1. *Some* success with variable output rules.
+   - Solution: import random and then use lambda match: random.choice from defined option:
+>
+    # Multi-Irregular Root Rule
+    interrupt_glottal_i1= ["i'i", "ii'", "i'"]
+    interrupt_glottal_i2= ["i'i", "i'"]
+    s= re.sub(r"i'i(?=ts.+)", lambda match: random.choice(interrupt_glottal_i1), s)
+    s= re.sub(r"i'i(?=ts+(?=[nm]))", lambda match: random.choice(interrupt_glottal_i2), s)
+    interrupt_glottal_a1= ["a'a", "aa'", "a'"]
+    interrupt_glottal_a2= ["a'a", "a'"]
+    s= re.sub(r"a'a(?=[ḵx̱g̱]+(?=[suanm]))", lambda match: random.choice(interrupt_glottal_a2), s)
+    s= re.sub(r"a'a(?=[ḵx̱]+(?=t).+)", lambda match: random.choice(interrupt_glottal_a1), s)
+2. Few issues/considerations:
+   - Must ensure that dictionary entry as Phrase Builder does not randomly alternate before concatenation. I think I have overcome this issue.
+   - lambda match: random.choice() gives 1 random choice of all options. Unlike fst tests, you don't get all possible options. Instead you can keep rotating through possible ouput. There might be pros for this from a learner's standpoint (i.e., to demonstrate variability of the interrupting glottals ...)
+   - Code has to be changed to be sensitive to strings and not phonological categories ... More rewriting is required for these rules than others.
+   - Likewise, placement of rules in re.sub() order is currently at end of operations (! *Opposite of fst rules*) 😲 Considering difference in pathway to Output for fst vs **langlit**, this reverse order might be ideal ... It seems harder to preserve/specify root forms from changing in **langlit** than fst, so should save to end/near end?
+   - Still need to add interrupting "o'o" >> "o'o" | "o'" option.
+   - Still need to add optional "ts" >> "dz" rule that will affect contexts for nts' [ i'i ~ ii' ~ i' ] {ts/dz} ...
+   - Still need to change x_ >> k_ rule that will affect some contexts for (+?=[łst]), should also rewrite root V as "a'" ...
+   - -SX causes weird loop that means multiple double-clicks to reset/undo last step ... don't know why ... -SX was in general commented out for tests since relates to Verbal Morphology. However, should diagnose bug.
+3. Can **langlit** support multiple / full display of potential choices? Different function would be needed, but which? Will discuss with SNg.
+4. The Morphological Analyzer has been broken for some time ... I want to investigate at next meeting too. Says lexc file is un-read in Terminal, but shouldn't that be used for Phrase Builder?
+5. Will continue to plug away at low hanging rule fruit. Will make spreadsheet for more systematic approach.
+
+### 2026-11-18
+1. Fiddling with **langlit** rules for variable output ... no success ...
+
 # Week 10
 ## 2026-11-08 - 2026-11-14
 ## Work Streams Schedule Week 10
@@ -6,7 +55,7 @@
 
 - [] Testing: Testing of prelim TouchCounts
 
-**Status**: Completed
+**Status**:
 
 - [] Rewrites: Fix 3 paradigms
 
