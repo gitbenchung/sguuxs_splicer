@@ -6,18 +6,58 @@
 
 - [] Administration: Negotiate feedback from community on TouchCounts
 
-**Status**:
+**Status**: Not Started
 
 - [] Testing: Get all tests to pass!
 
-**Status**:
+**Status**: Ongoing!
 
 - [] Rewrites: Final fixes
 
 **Status**: Ongoing!
 
 ### 2026-11-21
-### 2026-11-20
+1. Integrated Double Fricative Deletion, L-Barred L Deletion (Optional), SimHiatus, and updated Multi-Irregular Root Rules:
+>
+    SimHiatus ch/ts/ts' + sm > epenthesis /i/
+    s= re.sub(r"(?:(?<=ch|ts)|(?<=ts'))sm\b", r"i\g<0>", s)
+
+>
+    Double Fricative Deletion
+    s= re.sub(r'([ss])\1', r'\1', s)
+    s= re.sub(r"(?:(?<=ch|ts)|(?<=ts'))s\b", r"", s)
+    s= re.sub(r'([łł])\1', r'\1', s)
+
+>
+    L-Barred L Deletion Optional Rule
+    s= re.sub(r'([lł])\1', r'ł?', s)
+
+>
+    Multi-Irregular Root Rule
+    interrupt_glottal_i1= ["i'i", "ii'", "i'"]
+    interrupt_glottal_i2= ["i'i", "i'"]
+    s= re.sub(r"i'i(?:(?=[ts]\b.+)|(?=l.+))", lambda match: random.choice(interrupt_glottal_i1), s)
+    s= re.sub(r"i'i(?:(?=[ts]\b)|(?=l)+(?=[nm]))", lambda match: random.choice(interrupt_glottal_i2), s)
+    interrupt_glottal_a1= ["a'a", "aa'", "a'"]
+    interrupt_glottal_a2= ["a'a", "a'"]
+    s= re.sub(r"a'a(?=[ḵx̱g̱mtdyẅ]+(?=[suanmł]))", lambda match: random.choice(interrupt_glottal_a2), s)
+    s= re.sub(r"a'a((?=[ḵx̱mtdyẅ]+(?=t)))", lambda match: random.choice(interrupt_glottal_a1), s)
+    interrupt_glottal_o1= ["o'o", "o'"]
+    s= re.sub(r"o'o(?:(?=[nm].+))", lambda match: random.choice(interrupt_glottal_o1), s)
+
+2. Issue with Double I Deletion rule ...
+   - Since ii and i can be at word edge, I am not sure a regex can distinguish when ii is acceptable since it's a root versus ii as in i+i, which should be reduced to i+0.
+   - Spent a good amount of time fiddling and coming up with squat for this rule.
+3. Expanded vocabulary for testing like *łmkdii* to test for Double I Deletion.
+4. Considering making ***langlit*** repo on Github soon ...
+5. Will continue to add low-hanging fruit rules before meeting 2026-11-25
+   - Topics to discuss at meeting:
+     - Review stock of current rules / demonstrate optionality
+     - Discuss Double I Deletion
+     - Discuss Morphological Analyzer
+     - Discuss Final Report Writing
+       - Possible directions: (a) more user-guide focused; (b) comparative of challenges with old fst vs *langlit*; (c) case-study with interrupting glottal and rendering computationally ...
+
 ### 2026-11-19
 1. *Some* success with variable output rules.
    - Solution: import random and then use lambda match: random.choice from defined option:
@@ -46,6 +86,7 @@
 
 ### 2026-11-18
 1. Fiddling with **langlit** rules for variable output ... no success ...
+<img width="128" height="110" alt="megan-soo-dog-meme" src="https://github.com/user-attachments/assets/8f6d3551-d0d6-4c61-96f4-27e8383dc9e6" />
 
 # Week 10
 ## 2026-11-08 - 2026-11-14
