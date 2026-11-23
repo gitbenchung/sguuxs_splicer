@@ -1,3 +1,50 @@
+# Week 12
+## 2026-11-22 - 2026-11-28
+## Work Streams Schedule Week 11
+> [!NOTE]
+> *See course outline for stream completion rubric* (i.e., completion of green cells 🟩 vs others & how they accrue).
+
+- [] Administration: Writing
+
+**Status**:
+
+### 2026-11-28
+### 2026-11-27
+### 2026-11-26
+### 2026-11-25
+### 2026-11-24
+### 2026-11-23
+### 2026-11-22
+1. Updating some rules. Some quirks persist:
+   - For the L-Barred-L Deletion rule: lagyi'il + ł >> lagyi'ił OR lagyi'ił. However, for some reason, output becomes: lagyi'i in cases that it is not lagyi'ił.
+     - Affected by Multi-Irregular Root Rule to change i'i vowel & lambda match: random.choice(). Aside from these, nothing else should be flubbing it. Not sure where the deletion is coming into play.
+>  
+    L-Barred L Deletion Optional Rule
+    s= re.sub(r'lł\b', lambda match: random.choice(['lł','ł']), s)
+
+2. Double I Deletion rule remains a challenge.
+   - For words like łmkdii, łmkdii + i >> łmkdii + 0. Same should go for words like iłi'i + i >> iłi'i + 0. The current condition sets it to preserve ii at end of word. I am not sure how to specify that ii ***pre-concatenation*** is fine but i+i ***post-concatenation*** results in replacing additional i >> 0.
+     - Not sure regex can do it alone. Might need to specify allowable words/roots?
+>
+    Glide Insert
+    s= re.sub(r'(h\b\s*+(?=u)|[aeiouüa̠]+(?=(?<!i)[i]|[u]))', r'\1y',s)
+    Double I Deletion
+    s= re.sub(r'i+(?=ii\b)', r'', s)
+
+**Note**: Glide Insert Rule was also modified to prevent glide insertion between ii >> *iyi. Theoretically, should not occur. Had iłi'iyi in test parser, but think that was my own typo.
+
+3. Some wins:
+   - Fixed weird i'i root rewrite/glottal move rule so it words 100% of the time now.
+   - Added DZ Voicing Optional Rule
+>   
+    DZ Voicing Optional Rule
+    s= re.sub(r"((?:(?<=['])|(?<=[iüua̠a]))ts+(?:(?=[mn])|(?=[aeiouüa̠])))", lambda match: random.choice(["ts", "dz"]), s)
+
+    Now works in tandem to make all possible nts'i'its output randomised!
+
+4. Have comparative rule conversation tracking sheet. Can show at meeting 2026-11-25.
+   - Rule are easier to condense in Python, but take more time to formulate than in foma.
+
 # Week 11
 ## 2026-11-15 - 2026-11-21
 ## Work Streams Schedule Week 11
