@@ -12,8 +12,22 @@
 ### 2026-11-27
 ### 2026-11-26
 ### 2026-11-25
-### 2026-11-24
-### 2026-11-23
+1. Okay, got home and kept playing around with this. Tapping out for the day:
+   - Meeting with SNg summary:
+     - Some of my macgyvered edge signaling was not working.
+       - Switching to **'-'** to mark morpheme boundaries. (Tried using '+' but something in the code does not make '+'s visible it turns out ... must be something in app.
+       - **'-'** will be used to signal and retain roots integrity (unless rewritten).
+     - Currently rebuilding since the changes caused everything to be buggy. Mostly fixed up the problematic test-cases ('grandmother' and 'woman'). However, unsure if random.choice is working again. Will need to investigate further.
+     - Double I Deletion & L-Barred L Deletion Optional Rule were worked through.
+       - Currently their rewrites do not crash the dang thing, but have not tested them out just yet. (I am tired today.)
+       - Glide Insert rule was rewritten as well.
+     - Direction for report
+       - Make easily submittable following ethics approval.
+       - Base off a UBCWPL template if available.
+       - Aim for branding style technical report (i.e., what is it, how does it work, what is the coverage (Lexicon, parts of the tool, etc.), how to use etc.)
+     - Will send SNg the error code from Morphological Analyzer so we can see what is up at next meeting.
+2. Will email CForbes & AEdgar by end of week to find a demo time before mid-December. Think I will have a workable model by then.
+3. I am going to add the tsi langlit somewhere subtle on my Github for you, SNg, to access. I think it is fleshed out enough and will be easier to collaborate on if live somewhere. Will do by weekend (EOD Saturday).
 ### 2026-11-22
 1. Updating some rules. Some quirks persist:
    - For the L-Barred-L Deletion rule: lagyi'il + ł >> lagyi'ił OR lagyi'ił. However, for some reason, output becomes: lagyi'i in cases that it is not lagyi'ił.
