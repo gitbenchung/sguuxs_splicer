@@ -1,5 +1,5 @@
 # Week 12
-## 2026-11-22 - 2026-11-28
+## 2026-11-22 - 2026-11-27
 ## Work Streams Schedule Week 11
 > [!NOTE]
 > *See course outline for stream completion rubric* (i.e., completion of green cells 🟩 vs others & how they accrue).
@@ -8,9 +8,10 @@
 
 **Status**:
 
-### 2026-11-28
 ### 2026-11-27
 ### 2026-11-26
+1. Emailed AEdgar and CForbes about time for demo before mid-December.
+   - @SNg, let me know if you want to come!
 ### 2026-11-25
 1. Okay, got home and kept playing around with this. Tapping out for the day:
    - Meeting with SNg summary:
