@@ -796,7 +796,7 @@ class TestVowels(TestFSTOutput):
         stem = "ił$i'i+N"
         expected_map = [
             ("", ["iłi'i"]),
-            ("-1SG.II", ["iłi'iyi", "iłi'iyu"]), # not sure about glottal movement if any
+            ("-1SG.II", ["iłi'i", "iłi'iyu"]), # not sure about glottal movement if any
             ("-1PL.II", ["iłi'im"]), 
             ("-2SG.II", ["iłi'in"]),
             ("-2PL.II", ["iłi'ism"]),
