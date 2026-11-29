@@ -6,9 +6,15 @@
 
 - [] Administration: Writing
 
-**Status**:
+**Status**: In progress
 
 ### 2026-11-27
+1. Rewrote rules for \- & - morphological boundary inclusion.
+  - *Weirdly* in some cases, I can't use the backspace because it shows up as the Output?
+  - Once a change happens in the pipeline, the morphology erases the boundary, so you have to strategically add it in the replacement so the boundary can be read again later in the code.
+  - The colouration is a bit off in identifying the clitic in the UI, but I think that is low-stakes right now for an issue.
+2. Moving glottal/irregular root rule is fixed as well as Double I Deletion. It is very simple with the morpheme boundary. Woohoo!
+3. Templates are acquired, and outlining for report has commenced.
 ### 2026-11-26
 1. Emailed AEdgar and CForbes about time for demo before mid-December.
    - @SNg, let me know if you want to come!
