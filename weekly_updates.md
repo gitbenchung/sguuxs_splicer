@@ -11,10 +11,24 @@
 ### 2026-12-05
 ### 2026-12-04
 ### 2026-12-03
-### 2026-12-02
-### 2026-12-01
+1. Updated langlit with other test vocabulary.
+   - Some diacritics are noticeably a different font in Dictionary section versus Phrase Builder.
+     - Believe that in .yaml this can be dealt with.
+   - **Note**: variants are listed as separate entries (e.g., *waap* & *waalp* = house). Will need to see these can be conflated or not.
+2. Fixed a cluster rule in Python, easy fix. Negative lookahead to prevent voicing in cluster with (sx_). Woohoo!
+3. Need to think through how to incorporate stress/deal with H-final words (which mark stress in the orthography). Unique epenthesis rules are also needed (e.g., o-epenthesis.
+   - Thinking that since these H-final words tend to be so short anyways (monosyllabic), I can make the phonology sensitive to the root itself? No? Bad idea?
+4. Insight through debugging about function in code. For -SX and -ATTR (which I added since I forgot to add it initially in the Series II Inflection ...), I figured out why langlit gets so weird with undoing the last step in the UI.
+   - Because there is only one option ... it automatically forces this step, but does so in a way that does not make it very recognisable to the user. However, it is recognisable in the code as an automatic step. There is a ***c*** prompt to allow it. Considering adding -SX and -ATTR into one LEXICON category to prevent this automation.
+5. Time-blocked out my schedule to write report: Personal deadline window is Dec 15-17th.
+6. Will continue to update weekly updates here, but edit in [langlit](https://github.com/gitbenchung/langlit)
+ 
 ### 2026-11-30
-### 2026-11-29
+1. Heard back from CForbes. Ethics was bumped to leadership, but still waiting to discuss.
+   - Will chat with AEdgar shortly to find time for demo.
+2. Responded and shared GitHub fork for [langlit](https://github.com/gitbenchung/langlit)
+   - Also mentioned hosting flexibility.
+   - Waiting to hear back.
 
 # Week 12
 ## 2026-11-22 - 2026-11-28
