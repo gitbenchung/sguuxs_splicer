@@ -10,6 +10,12 @@
 
 ### 2026-12-05
 ### 2026-12-04
+1. Did some/final outlining for report. Woohoo!
+   - Committing to doing it in LaTeX ... which is not my strong suit, but this is all about learning, eh?
+2. Was able to install pdflatex in WSL for subprocess to work in python in **langlit**. Woohoo!
+   - Morphological analyser still does not analyse. But ... the phrase builder works? Hmmm ...
+<img width="128" height="110" alt="megan-soo-dog-meme" src=https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MXA0cDFpaTBnZjl6ajI1bTZvdW9veHUwMGJ2dzNnYWVhMmRuOHAwNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/q9ETKoMaBMsNy/giphy.gif />   
+     
 ### 2026-12-03
 1. Updated langlit with other test vocabulary.
    - Some diacritics are noticeably a different font in Dictionary section versus Phrase Builder.
