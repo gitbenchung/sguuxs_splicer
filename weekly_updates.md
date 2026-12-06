@@ -9,6 +9,7 @@
 **Status**: In progress
 
 ### 2026-12-05
+1. Reacquainting myself with LaTeX. Continued drafting.
 ### 2026-12-04
 1. Did some/final outlining for report. Woohoo!
    - Committing to doing it in LaTeX ... which is not my strong suit, but this is all about learning, eh?
