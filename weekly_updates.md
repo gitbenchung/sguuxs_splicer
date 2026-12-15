@@ -4,10 +4,17 @@
 > [!NOTE]
 > *See course outline for stream completion rubric* (i.e., completion of green cells 🟩 vs others & how they accrue).
 
-- [] Administration: Writing
+- [X] Administration: Writing
 
-**Status**: Almost completed!
+**Status**: Completed
 
+### 2026-12-15
+1. Finished!
+
+### 2026-12-14
+1. Almost finished.
+   - Editing!
+   - 
 ### 2026-12-13
 1. Reformatting and editing.
    - Re-zhuzhed/formatted references.
