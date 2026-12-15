@@ -1,3 +1,50 @@
+# Week 15
+## 2026-12-13 - 2026-12-19
+## Work Streams Schedule Week 15
+> [!NOTE]
+> *See course outline for stream completion rubric* (i.e., completion of green cells 🟩 vs others & how they accrue).
+
+- [] Administration: Writing
+
+**Status**: Almost completed!
+
+### 2026-12-13
+1. Reformatting and editing.
+   - Re-zhuzhed/formatted references.
+   - On timeline to send report to SNg 2026-12-14 or 2026-12-15!
+
+# Week 14
+## 2026-12-06 - 2026-12-13
+## Work Streams Schedule Week 14
+> [!NOTE]
+> *See course outline for stream completion rubric* (i.e., completion of green cells 🟩 vs others & how they accrue).
+
+- [] Administration: Writing
+
+**Status**: First draft finished!
+
+### 2026-12-10 - 12
+1. Powered through writing blitz. First draft written for full report.
+
+> [!IMPORTANT]
+> Week 14-related tasks were updated late to GitHub 🙁
+
+### 2026-12-09
+1. Family news update. Productivity & focus wane.
+
+### 2026-12-08
+1. Quick chat with SNg at Flash Talks. Pushed langlit-version to GitHub so changes are visible for SNg to peruse.
+
+### 2026-12-07
+1. Met with SNg. Did some print statement debugging.
+2. FST analyzer still not functioning. Tested with non-alternating stems to see if part of bug was their rando.choic(). However, not the case. 
+
+### 2026-12-06
+1. Drafting/writing.
+
+### 2026-12-05
+1. Reacquainting myself with LaTeX. Continued drafting.
+
 # Week 13
 ## 2026-11-29 - 2026-12-05
 ## Work Streams Schedule Week 13
