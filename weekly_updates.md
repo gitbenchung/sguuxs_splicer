@@ -27,17 +27,17 @@
 1. Powered through writing blitz. First draft written for full report.
 
 > [!IMPORTANT]
-> Week 14-related tasks were updated late to GitHub 🙁
+> Week 14-related tasks were updated late to GitHub 🙁😿🪊.
 
 ### 2026-12-09
 1. Family news update. Productivity & focus wane.
 
 ### 2026-12-08
-1. Quick chat with SNg at Flash Talks. Pushed langlit-version to GitHub so changes are visible for SNg to peruse.
+1. Quick chat with SNg at Flash Talks RE: current state of tool. Pushed langlit-version to GitHub so changes are visible for SNg to peruse.
 
 ### 2026-12-07
 1. Met with SNg. Did some print statement debugging.
-2. FST analyzer still not functioning. Tested with non-alternating stems to see if part of bug was their rando.choic(). However, not the case. 
+2. FST analyzer still not functioning. Tested with non-alternating stems to see if part of bug was their random.choice() component. However, not the case. 
 
 ### 2026-12-06
 1. Drafting/writing.
